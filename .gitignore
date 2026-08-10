@@ -2,6 +2,12 @@ build/
 .vscode/
 .idea/
 cmake-build-*/
+
+# local / temporary
+Temporary/
+Testing/
+
+# binaries / artifacts
 *.o
 *.a
 *.out
